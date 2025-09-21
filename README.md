@@ -1,4 +1,4 @@
-# 🐟 IoT Fish Farming System
+# 🐟 IoT Wolffia Farming System
 ### ระบบเพาะเลี้ยงไข่ผำด้วย Internet of Things
 
 <img width="367" height="345" alt="image" src="https://github.com/user-attachments/assets/2c2b2127-1c34-4d1d-84fd-c3ea9d7db896" />
